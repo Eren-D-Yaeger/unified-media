@@ -1,0 +1,63 @@
+{
+  "_type": "playlist",
+  "id": "UCtesttesttesttesttestte",
+  "uploader": "测试频道",
+  "channel_id": "UCtesttesttesttesttestte",
+  "title": "测试频道 - Videos",
+  "entries": [
+    {
+      "_type": "url",
+      "ie_key": "Youtube",
+      "id": "vid00000001",
+      "title": "第三集 标题",
+      "duration": 300,
+      "uploader": "测试频道",
+      "url": "https://www.youtube.com/watch?v=vid00000001",
+      "timestamp": 1735689600
+    },
+    {
+      "_type": "url",
+      "ie_key": "Youtube",
+      "id": "vid00000002",
+      "title": "第一集 标题",
+      "duration": 60,
+      "uploader": "测试频道",
+      "url": "https://www.youtube.com/watch?v=vid00000002",
+      "upload_date": "20240115"
+    },
+    {
+      "_type": "url",
+      "ie_key": "Youtube",
+      "id": "vid00000003",
+      "title": "第二集 标题",
+      "duration": null,
+      "duration_string": "12:34",
+      "uploader": "测试频道",
+      "url": "https://www.youtube.com/watch?v=vid00000003"
+    },
+    {
+      "_type": "url",
+      "ie_key": "Youtube",
+      "id": "vid00000001",
+      "title": "第三集 标题（重复）",
+      "duration": 300,
+      "uploader": "测试频道",
+      "url": "https://www.youtube.com/watch?v=vid00000001",
+      "timestamp": 1735689600
+    },
+    {
+      "_type": "url",
+      "ie_key": "Youtube",
+      "id": "vid00000004",
+      "title": "[Private video]",
+      "duration": 10,
+      "availability": "private",
+      "url": "https://www.youtube.com/watch?v=vid00000004"
+    },
+    {
+      "_type": "url",
+      "ie_key": "Youtube",
+      "title": "没有 id 也没有 url 的坏条目"
+    }
+  ]
+}

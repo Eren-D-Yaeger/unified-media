@@ -1,0 +1,54 @@
+{
+  "category": "context_chain",
+  "label": "连续上下文",
+  "description": "单句看会翻错、放进上下文才对的句子（代词指代、省略主语、承接上文）。",
+  "glossary": {
+    "传感器": "sensor",
+    "摄像头": "camera",
+    "点赞": "like"
+  },
+  "cases": [
+    {
+      "id": "ctx-01",
+      "source": "我们先测一下房间的温度。",
+      "required": ["temperature"],
+      "forbidden": []
+    },
+    {
+      "id": "ctx-02",
+      "source": "它不是摄像头，而是一个红外传感器。",
+      "required": ["sensor"],
+      "forbidden": []
+    },
+    {
+      "id": "ctx-03",
+      "source": "所以刚才那个数字其实一直在变。",
+      "required": ["number"],
+      "forbidden": []
+    },
+    {
+      "id": "ctx-04",
+      "source": "对，这就是它读到的东西。",
+      "required": ["read"],
+      "forbidden": []
+    },
+    {
+      "id": "ctx-05",
+      "source": "我们把这两个数值相减，就得到了温差。",
+      "required": ["difference"],
+      "forbidden": []
+    },
+    {
+      "id": "ctx-06",
+      "source": "这一步做完以后，前面那个公式就能用了。",
+      "required": ["formula"],
+      "forbidden": []
+    },
+    {
+      "id": "ctx-07",
+      "source": "明白了就点个赞吧，我们继续往下讲。",
+      "required": ["like"],
+      "forbidden": ["compliment", "praise"]
+    }
+  ]
+}

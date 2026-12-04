@@ -1,0 +1,54 @@
+{
+  "category": "everyday",
+  "label": "普通对话",
+  "description": "日常口语，考察基础语义与「点赞/订阅」这类高频动作词不被自由发挥。",
+  "glossary": {
+    "点赞": "like",
+    "订阅": "subscribe",
+    "小铃铛": "notification bell"
+  },
+  "cases": [
+    {
+      "id": "everyday-01",
+      "source": "如果喜欢这期内容，请点赞并订阅频道。",
+      "required": ["like", "subscribe"],
+      "forbidden": ["compliment", "praise", "thumb up", "agree with"]
+    },
+    {
+      "id": "everyday-02",
+      "source": "别忘了点赞之后打开小铃铛。",
+      "required": ["like", "notification bell"],
+      "forbidden": ["bell is small", "little bell"]
+    },
+    {
+      "id": "everyday-03",
+      "source": "今天天气不错，我们出去走走吧。",
+      "required": ["weather"],
+      "forbidden": []
+    },
+    {
+      "id": "everyday-04",
+      "source": "麻烦帮我把窗户关一下，有点冷。",
+      "required": ["window"],
+      "forbidden": []
+    },
+    {
+      "id": "everyday-05",
+      "source": "这件事我再想一想，明天给你答复。",
+      "required": ["tomorrow"],
+      "forbidden": []
+    },
+    {
+      "id": "everyday-06",
+      "source": "地铁上人太多了，我差点没挤上去。",
+      "required": ["subway"],
+      "forbidden": []
+    },
+    {
+      "id": "everyday-07",
+      "source": "先吃饭还是先看电影？你决定。",
+      "required": ["movie"],
+      "forbidden": []
+    }
+  ]
+}

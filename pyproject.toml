@@ -1,0 +1,87 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "unifiedmedia"
+version = "1.5.2"
+description = "UnifiedMedia —— 统一媒体工作站（本地播放 + 批量下载 + 媒体库）"
+readme = "docs/MASTER_PLAN.md"
+requires-python = ">=3.12"
+license = { text = "Proprietary" }
+authors = [{ name = "UnifiedMedia Team" }]
+keywords = ["pyside6", "mpv", "yt-dlp", "media"]
+classifiers = [
+    "Programming Language :: Python :: 3.12",
+    "Environment :: Win32 (MS Windows)",
+    "Topic :: Multimedia :: Video",
+]
+dependencies = [
+    "PySide6==6.12.0",
+    "mpv==1.0.8",
+    "yt-dlp==2026.10.26",
+    "requests==2.34.2",
+    "beautifulsoup4==4.15.0",
+    "pillow==13.0.0",
+    "Send2Trash==2.1.0",
+    "mutagen==1.48.1",
+]
+
+[project.optional-dependencies]
+dev = ["pytest==9.2.0", "pytest-qt==4.5.0", "pyinstaller==6.22.3"]
+
+[project.gui-scripts]
+unifiedmedia = "app.main:main"
+
+[tool.setuptools]
+packages = [
+    "app",
+    "app.bootstrap",
+    "app.models",
+    "app.services",
+    "app.services.events",
+    "app.services.settings",
+    "app.services.player",
+    "app.services.downloader",
+    "app.services.library",
+    "app.adapters",
+    "app.adapters.localspeedplayer",
+    "app.adapters.youtube_batch_downloader",
+    "app.ui",
+    "app.ui.shell",
+    "app.ui.widgets",
+    "app.ui.pages",
+    "app.ui.pages.workbench",
+    "app.ui.pages.player",
+    "app.ui.pages.downloader",
+    "app.ui.pages.library",
+    "app.ui.pages.settings",
+]
+
+[tool.setuptools.package-data]
+app = ["resources/styles/*.qss", "resources/icons/*"]
+
+[tool.pytest.ini_options]
+minversion = "8.0"
+# pytest-qt 使用 PySide6 后端（必须与运行期实际绑定的 Qt 一致）
+qt_api = "pyside6"
+testpaths = ["tests"]
+# 让 `import app` 在仓库根直接可用（不依赖 pip install -e）
+pythonpath = ["."]
+addopts = "-ra --strict-markers"
+markers = [
+    "unit: 纯逻辑单元测试，不需要 Qt",
+    "integration: 跨模块或依赖真实外部资源（文件/ffmpeg/网络）的集成测试",
+    "gui: 需要 QApplication 的界面测试，统一在 offscreen 平台运行",
+    "slow: 耗时较长的测试",
+    "network: 需要联网的测试",
+]
+filterwarnings = [
+    "ignore::DeprecationWarning:shiboken6.*",
+]
+
+[tool.pyright]
+pythonVersion = "3.12"
+include = ["app", "tests"]
+exclude = [".venv", "build", "dist"]
+typeCheckingMode = "basic"

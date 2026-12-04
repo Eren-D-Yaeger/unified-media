@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv/
+.venv_ai/
+dist/
+build/
+models/
+bin/
+lib/
+downloads/
+logs/
+.smoke/
+.pytest_cache/
+*.log
+*.sqlite*
+cookies.txt

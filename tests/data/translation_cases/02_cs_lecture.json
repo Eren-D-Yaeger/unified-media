@@ -1,0 +1,58 @@
+{
+  "category": "cs_lecture",
+  "label": "计算机专业课程",
+  "description": "技术课术语必须准确（线程/进程/缓存/编译），考察专业词不被口语化。",
+  "glossary": {
+    "线程": "thread",
+    "进程": "process",
+    "缓存": "cache",
+    "编译": "compile",
+    "堆": "heap",
+    "栈": "stack",
+    "垃圾回收": "garbage collection"
+  },
+  "cases": [
+    {
+      "id": "cs-01",
+      "source": "一个进程里可以有多个线程，它们共享堆内存。",
+      "required": ["process", "thread", "heap"],
+      "forbidden": ["line cheng", "route", "course"]
+    },
+    {
+      "id": "cs-02",
+      "source": "这段代码在编译时会报错，因为类型不匹配。",
+      "required": ["compile", "type"],
+      "forbidden": ["translate", "edit"]
+    },
+    {
+      "id": "cs-03",
+      "source": "把热点数据放进缓存可以显著降低延迟。",
+      "required": ["cache", "latency"],
+      "forbidden": ["buffer pool"]
+    },
+    {
+      "id": "cs-04",
+      "source": "栈是后进先出，队列是先进先出。",
+      "required": ["stack", "queue"],
+      "forbidden": ["late in first out", "advanced first out"]
+    },
+    {
+      "id": "cs-05",
+      "source": "垃圾回收器会定期清理不再被引用的对象。",
+      "required": ["garbage collection", "reference"],
+      "forbidden": ["rubbish recycle", "trash recovery"]
+    },
+    {
+      "id": "cs-06",
+      "source": "我们用一个哈希表把时间复杂度降到常数级。",
+      "required": ["time complexity"],
+      "forbidden": ["time complex grade", "constant grade"]
+    },
+    {
+      "id": "cs-07",
+      "source": "请注意，这个接口是幂等的，重复调用不会产生副作用。",
+      "required": ["idempotent"],
+      "forbidden": ["power", "equal power"]
+    }
+  ]
+}

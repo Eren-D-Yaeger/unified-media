@@ -1,0 +1,372 @@
+/* UnifiedMedia 暗色主题
+ * 选择器与 app/ui/** 中设置的 objectName / 属性一一对应，改名前先搜索代码。
+ */
+
+QWidget {
+    background-color: #14161a;
+    color: #e6e8eb;
+    font-family: "Microsoft YaHei UI", "Microsoft YaHei", "Segoe UI", sans-serif;
+    font-size: 13px;
+}
+
+QMainWindow, #AppRoot {
+    background-color: #101216;
+}
+
+/* ---------- 顶部栏 ---------- */
+#TopBar {
+    background-color: #1a1d23;
+    border-bottom: 1px solid #262a31;
+}
+
+#AppTitle {
+    font-size: 16px;
+    font-weight: 600;
+    color: #f2f4f7;
+}
+
+#AppSubtitle {
+    color: #7d848f;
+    font-size: 12px;
+}
+
+QLineEdit#SearchBox {
+    background-color: #21252c;
+    border: 1px solid #2c3138;
+    border-radius: 6px;
+    padding: 6px 10px;
+    color: #b9bec7;
+    selection-background-color: #2f6feb;
+}
+
+QLineEdit#SearchBox:focus {
+    border: 1px solid #3b82f6;
+}
+
+QToolButton#ThemeToggle {
+    background-color: #21252c;
+    border: 1px solid #2c3138;
+    border-radius: 6px;
+    padding: 6px 12px;
+    color: #c8ccd3;
+}
+
+QToolButton#ThemeToggle:hover {
+    background-color: #2a2f37;
+    border-color: #3b82f6;
+}
+
+/* ---------- 左侧导航 ---------- */
+QListWidget#SideNav {
+    background-color: #171a1f;
+    border: none;
+    border-right: 1px solid #24272e;
+    padding: 8px 6px;
+    outline: 0;
+}
+
+QListWidget#SideNav::item {
+    color: #b6bcc6;
+    border-radius: 6px;
+    padding: 10px 12px;
+    margin: 2px 2px;
+}
+
+QListWidget#SideNav::item:hover {
+    background-color: #20242b;
+    color: #eef1f5;
+}
+
+QListWidget#SideNav::item:selected {
+    background-color: #23344f;
+    color: #ffffff;
+    border-left: 3px solid #3b82f6;
+}
+
+/* ---------- 页面容器 ---------- */
+QWidget#PageRoot {
+    background-color: #101216;
+}
+
+QLabel#SectionTitle {
+    font-size: 17px;
+    font-weight: 600;
+    color: #f2f4f7;
+}
+
+QLabel#SectionSubtitle {
+    font-size: 12px;
+    color: #868d99;
+}
+
+#SectionHeader {
+    border-bottom: 1px solid #23262d;
+}
+
+#PanelPlaceholder, #ContentPanel {
+    background-color: #171a1f;
+    border: 1px solid #23262d;
+    border-radius: 8px;
+}
+
+QLabel#PlaceholderHint {
+    color: #7f868f;
+    font-size: 12px;
+}
+
+/* ---------- 空状态 ---------- */
+#EmptyState {
+    background-color: #15181d;
+    border: 1px dashed #2b3038;
+    border-radius: 8px;
+}
+
+QLabel#EmptyGlyph {
+    font-size: 28px;
+    color: #4b5563;
+}
+
+QLabel#EmptyTitle {
+    font-size: 14px;
+    font-weight: 600;
+    color: #c5cad2;
+}
+
+QLabel#EmptyDescription {
+    color: #7f868f;
+}
+
+QLabel#EmptyHint {
+    color: #6b7280;
+    font-size: 12px;
+}
+
+/* ---------- 分隔条 ---------- */
+QSplitter::handle {
+    background-color: #23262d;
+}
+
+QSplitter::handle:horizontal {
+    width: 6px;
+}
+
+QSplitter::handle:vertical {
+    height: 6px;
+}
+
+QSplitter::handle:hover {
+    background-color: #3b82f6;
+}
+
+/* ---------- 通用按钮 ---------- */
+QPushButton {
+    background-color: #232830;
+    border: 1px solid #2f353d;
+    border-radius: 6px;
+    padding: 6px 14px;
+    color: #d7dbe1;
+}
+
+QPushButton:hover:enabled {
+    background-color: #2b313a;
+    border-color: #3b82f6;
+}
+
+QPushButton:disabled {
+    color: #5c626b;
+    background-color: #1b1f25;
+    border-color: #262a31;
+}
+
+/* ---------- 播放列表的图标按钮（1.6.0 窄面板）----------
+   通用按钮的水平内边距是 14px（左右共 28px），在 13px 的字形上等于一圈空白——
+   五个「＋文件 / ＋目录 / － / ↑ / ↓」自然宽总和 361px，而播放列表面板常态只有
+   169~235px，于是被压成「文 / 目 / ≡ / | / |」。窄面板下整行换成单字形图标，
+   用这条规则把水平 padding 收到 2px（实测单按钮 ≈19px，五个一行 111px）。 */
+QPushButton#PlaylistTool {
+    padding: 4px 2px;
+    min-width: 0px;
+}
+
+QPushButton#PrimaryButton {
+    background-color: #2563eb;
+    border-color: #2563eb;
+    color: #ffffff;
+}
+
+QPushButton#PrimaryButton:hover:enabled {
+    background-color: #3b82f6;
+}
+
+/* ---------- 工作台视图切换（三段：双栏 / 播放 / 下载） ---------- */
+/* 放在页头同一行里，所以比通用按钮矮一档（padding 4px 10px + 12px 字），
+   保证不把 SectionHeader 撑高。 */
+QPushButton#FocusSegment {
+    background-color: transparent;
+    border: 1px solid #2f353d;
+    border-radius: 6px;
+    padding: 3px 10px;
+    font-size: 12px;
+    color: #9aa3af;
+}
+
+QPushButton#FocusSegment:hover:enabled {
+    background-color: #2b313a;
+    color: #e6e9ee;
+}
+
+QPushButton#FocusSegment:checked {
+    background-color: #23344f;
+    border-color: #3b82f6;
+    color: #ffffff;
+}
+
+QPushButton#FocusSegment:disabled {
+    color: #4f555e;
+    background-color: transparent;
+    border-color: #23262d;
+}
+
+/* ---------- 表格 / 列表 / 文本面板 ---------- */
+QTableWidget, QTableView {
+    background-color: #15181d;
+    alternate-background-color: #191d23;
+    gridline-color: #23262d;
+    border: 1px solid #23262d;
+    border-radius: 6px;
+    selection-background-color: #23344f;
+    selection-color: #ffffff;
+}
+
+QHeaderView::section {
+    background-color: #1d2128;
+    color: #9aa1ac;
+    border: none;
+    border-bottom: 1px solid #262a31;
+    padding: 6px 8px;
+}
+
+QPlainTextEdit, QTextEdit {
+    background-color: #131619;
+    color: #a9b0ba;
+    border: 1px solid #23262d;
+    border-radius: 6px;
+    font-family: "Cascadia Mono", "Consolas", monospace;
+    font-size: 12px;
+}
+
+/* ---------- 状态栏 ---------- */
+QStatusBar {
+    background-color: #1a1d23;
+    color: #9aa1ac;
+    border-top: 1px solid #262a31;
+}
+
+QStatusBar::item {
+    border: none;
+}
+
+QLabel#StatusText {
+    color: #9aa1ac;
+}
+
+QLabel#VersionLabel {
+    color: #6b7280;
+}
+
+QProgressBar {
+    background-color: #1d2128;
+    border: 1px solid #2a2f37;
+    border-radius: 4px;
+    text-align: center;
+    color: #c8ccd3;
+    max-height: 12px;
+}
+
+QProgressBar::chunk {
+    background-color: #2563eb;
+    border-radius: 3px;
+}
+
+/* ---------- Toast ---------- */
+#Toast {
+    border-radius: 8px;
+    border: 1px solid #2f353d;
+    background-color: #22262d;
+}
+
+#Toast[level="info"] {
+    border-left: 4px solid #3b82f6;
+}
+
+#Toast[level="warning"] {
+    border-left: 4px solid #f59e0b;
+}
+
+#Toast[level="error"] {
+    border-left: 4px solid #ef4444;
+}
+
+QLabel#ToastText {
+    color: #e6e8eb;
+}
+
+/* ---------- 对话框 ---------- */
+QDialog {
+    background-color: #14161a;
+}
+
+QLabel#DialogSummary {
+    font-size: 14px;
+    font-weight: 600;
+    color: #f2f4f7;
+}
+
+QScrollBar:vertical {
+    background: #14161a;
+    width: 10px;
+    margin: 0;
+}
+
+QScrollBar::handle:vertical {
+    background: #333a44;
+    border-radius: 5px;
+    min-height: 24px;
+}
+
+QScrollBar::handle:vertical:hover {
+    background: #445066;
+}
+
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical {
+    height: 0;
+}
+
+/* ★ 1.6.0 修（缺陷：横向滚动条画成 1px 深色线 / 右侧斜纹）。
+   原来只有 :vertical 一条规则，横向滚动条走**默认样式**（原生 style 按系统调色板
+   自己画）—— 在深色主题下就是一条几乎纯黑的 1px 线 + 右端斜纹，
+   出现在字幕滚动区、最近播放列表底部（1320/1040/900 三档都有，r3 亦然）。
+   A/B 证据：把 horizontalScrollBarPolicy 设成 AlwaysOff 后 ``widget.grab()``
+   里该线完全消失（g_hbar_on.png / g_hbar_off.png）。
+   这里补齐横向规则，让它和竖向一模一样：10px 高、深色槽、圆角滑块。
+   ★ 为什么不直接 AlwaysOff：字幕条内容在窄布局下**真的**比视口宽
+   （实测视口 582 / 内容 1012，max=430），关掉就等于右侧控件永远够不到。 */
+QScrollBar:horizontal {
+    background: #14161a;
+    height: 10px;
+    margin: 0;
+}
+
+QScrollBar::handle:horizontal {
+    background: #333a44;
+    border-radius: 5px;
+    min-width: 24px;
+}
+
+QScrollBar::handle:horizontal:hover {
+    background: #445066;
+}
+
+QScrollBar::add-line:horizontal, QScrollBar::sub-line:horizontal {
+    width: 0;
+}

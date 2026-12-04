@@ -1,0 +1,26 @@
+{
+  "_type": "playlist",
+  "id": "123456",
+  "title": null,
+  "uploader": null,
+  "entries": [
+    {
+      "ie_key": "BiliBili",
+      "_type": "url",
+      "id": "BV1111111111",
+      "url": "https://www.bilibili.com/video/BV1111111111"
+    },
+    {
+      "ie_key": "BiliBili",
+      "_type": "url",
+      "id": "BV2222222222",
+      "url": "https://www.bilibili.com/video/BV2222222222"
+    },
+    {
+      "ie_key": "BiliBili",
+      "_type": "url",
+      "id": "BV3333333333",
+      "url": "https://www.bilibili.com/video/BV3333333333"
+    }
+  ]
+}

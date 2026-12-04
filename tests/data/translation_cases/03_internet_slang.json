@@ -1,0 +1,58 @@
+{
+  "category": "internet_slang",
+  "label": "网络用语",
+  "description": "弹幕/直播黑话。逐句翻译最容易在这里翻车（点赞→compliment 就属这一类）。",
+  "glossary": {
+    "点赞": "like",
+    "一键三连": "like, coin and favorite",
+    "三连": "like, coin and favorite",
+    "弹幕": "bullet comments",
+    "破防": "emotionally overwhelmed",
+    "老铁": "buddy",
+    "硬核": "hardcore"
+  },
+  "cases": [
+    {
+      "id": "slang-01",
+      "source": "觉得有用的话，记得一键三连。",
+      "required": ["like", "favorite"],
+      "forbidden": ["three links", "three companies", "three consecutive"]
+    },
+    {
+      "id": "slang-02",
+      "source": "这条弹幕把我笑到了。",
+      "required": ["bullet comments"],
+      "forbidden": ["barrage", "screen bullet"]
+    },
+    {
+      "id": "slang-03",
+      "source": "看到最后我直接破防了。",
+      "required": ["emotionally overwhelmed"],
+      "forbidden": ["broken defense", "break the defense"]
+    },
+    {
+      "id": "slang-04",
+      "source": "老铁们，这期真的很硬核。",
+      "required": ["hardcore"],
+      "forbidden": ["old iron", "hard core"]
+    },
+    {
+      "id": "slang-05",
+      "source": "这个视频太上头了，我刷了三遍。",
+      "required": ["video"],
+      "forbidden": []
+    },
+    {
+      "id": "slang-06",
+      "source": "别急着喷，先把视频看完再说话。",
+      "required": ["video"],
+      "forbidden": []
+    },
+    {
+      "id": "slang-07",
+      "source": "求点赞，求关注，求转发。",
+      "required": ["like"],
+      "forbidden": ["compliment", "praise", "seek praise"]
+    }
+  ]
+}

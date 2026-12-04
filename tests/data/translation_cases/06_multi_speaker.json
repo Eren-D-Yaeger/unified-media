@@ -1,0 +1,53 @@
+{
+  "category": "multi_speaker",
+  "label": "多人对话",
+  "description": "一问一答，考察说话人标签与问答配对关系不被合并或错位。",
+  "glossary": {
+    "老师": "teacher",
+    "学生": "student"
+  },
+  "cases": [
+    {
+      "id": "multi-01",
+      "source": "老师：同学们，今天我们先讲算法。",
+      "required": ["teacher"],
+      "forbidden": []
+    },
+    {
+      "id": "multi-02",
+      "source": "学生：老师，这一步我没听懂。",
+      "required": ["teacher"],
+      "forbidden": []
+    },
+    {
+      "id": "multi-03",
+      "source": "老师：没关系，我再讲一遍。",
+      "required": ["teacher"],
+      "forbidden": []
+    },
+    {
+      "id": "multi-04",
+      "source": "学生：好的，这次明白了。",
+      "required": ["student"],
+      "forbidden": []
+    },
+    {
+      "id": "multi-05",
+      "source": "主持人：刚才两位的观点好像不太一样。",
+      "required": ["host"],
+      "forbidden": []
+    },
+    {
+      "id": "multi-06",
+      "source": "嘉宾：是的，我从另一个角度看这个问题。",
+      "required": ["guest"],
+      "forbidden": []
+    },
+    {
+      "id": "multi-07",
+      "source": "主持人：那我们请观众投票决定。",
+      "required": ["host", "vote"],
+      "forbidden": []
+    }
+  ]
+}

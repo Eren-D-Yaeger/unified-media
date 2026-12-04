@@ -1,0 +1,34 @@
+# UnifiedMedia 运行期依赖
+# 版本取自 `.venv\Scripts\python.exe -m pip list`（2026-11-05 实测），一律用 `==` 锁定。
+# 安装：.venv\Scripts\python.exe -m pip install -r requirements.txt
+
+# --- 界面 ---
+PySide6==6.12.0
+
+# --- 播放内核（python-mpv 的发行包名是 mpv）---
+# 需要 <PROJECT_ROOT>\lib\mpv\libmpv-2.dll 才能实际加载
+mpv==1.0.8
+
+# --- 下载 ---
+yt-dlp==2026.10.26
+# Instagram 主页 / 作品的图片通路依赖 gallery-dl 枚举作品与直链
+# （yt-dlp 没有 Instagram 主页提取器）。未安装时程序照常启动，
+# 只有 Instagram 扫描/下载会给出可照做的中文提示（见 instagram_scanner）。
+gallery-dl>=1.30
+# yt-dlp 走 socks5:// 代理时需要 PySocks；本项目的代理探测/降级用原生 socket，
+# 不装也能用（缺它时只是无法把 socks5 串交给 yt-dlp，会自动降级到同端口 HTTP）。
+PySocks>=1.7.1
+
+# --- 资源/元数据 ---
+requests==2.34.2
+beautifulsoup4==4.15.0
+pillow==13.0.0
+mutagen==1.48.1
+Send2Trash==2.1.0
+
+# --- 测试（运行期同样需要，QA 复测直接可用）---
+pytest==9.2.0
+pytest-qt==4.5.0
+
+# --- 打包 ---
+pyinstaller==6.22.3

@@ -1,0 +1,55 @@
+{
+  "category": "proper_noun",
+  "label": "专有名词",
+  "description": "产品名/人名/技术名词不能被意译成普通词（Python 不是「蟒蛇」，PyTorch 不是「火炬」）。",
+  "glossary": {
+    "派森": "Python",
+    "Windows": "Windows",
+    "Argos": "Argos",
+    "智谱": "Zhipu"
+  },
+  "cases": [
+    {
+      "id": "noun-01",
+      "source": "这个脚本是用 Python 写的，跑在 Windows 上。",
+      "required": ["python", "windows"],
+      "forbidden": ["python snake", "boa"]
+    },
+    {
+      "id": "noun-02",
+      "source": "模型文件放在 Argos 语言包目录下面。",
+      "required": ["argos"],
+      "forbidden": []
+    },
+    {
+      "id": "noun-03",
+      "source": "我们用的是 CTranslate2 这个推理库。",
+      "required": ["ctranslate2"],
+      "forbidden": []
+    },
+    {
+      "id": "noun-04",
+      "source": "张老师上周在北京做了这场分享。",
+      "required": ["beijing"],
+      "forbidden": []
+    },
+    {
+      "id": "noun-05",
+      "source": "李工负责维护整个字幕流水线。",
+      "required": ["subtitle"],
+      "forbidden": []
+    },
+    {
+      "id": "noun-06",
+      "source": "这份文档来自智谱的官方仓库。",
+      "required": ["zhipu"],
+      "forbidden": []
+    },
+    {
+      "id": "noun-07",
+      "source": "接口返回的是 JSON，不是 XML。",
+      "required": ["json", "xml"],
+      "forbidden": []
+    }
+  ]
+}
